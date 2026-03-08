@@ -6,13 +6,21 @@ _Learn about the person you're helping. Update this as you go._
 - **What to call them:** Alex
 - **Pronouns:** he/him (assumed)
 - **Timezone:** Europe/Paris (GMT+1)
-- **Notes:** Founder/builder type. Runs Ready.co + several other projects (etudes-canada, brightbots.io, cybermba.io, nervousmarlin.com). Installed OpenClaw on a Raspberry Pi at home.
+- **Notes:** 26yo. Technical, likes to code. Installed OpenClaw on a Raspberry Pi at home.
+
+## Work & Projects
+
+- **Full-time:** Founder's Associate at Ready.co
+- **Side business:** brightbots.io — AI agency for SMEs (building this up)
+- **Technical co-founder:** cybermba.io — benchmarked learning platform
+- **Side project:** etudes-canada.com — downloadable guide for students wanting to study in Canada
 
 ## Context
 
-- Runs multiple Vercel projects — likely a developer or technical founder
-- Set up OpenClaw himself from scratch — comfortable with CLI/infra
-- Wants an AI assistant with real local access, not just a chatbot
+- Comfortable with CLI/infra — set up OpenClaw himself
+- Multiple Vercel deployments across projects
+- Wants a capable local AI assistant, not just a chatbot
+- Vercel token stored (in session) — needs to be persisted to credentials
 
 ---
 
