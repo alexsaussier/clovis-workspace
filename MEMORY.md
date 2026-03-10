@@ -39,6 +39,15 @@ _Last updated: 2026-03-08_
 - `~/.openclaw/credentials/gmail-test.py` — test Gmail connection
 - `~/.openclaw/credentials/gcal-test.py` — test Calendar connection
 
+## Communication Preferences
+- When building complex solutions, keep Alex updated with summaries of what files are created, why, and how they work
+- Don't go silent — send progress updates in Telegram as I build
+- Alex likes transparency into the code being generated
+
+## Model Usage Rules
+- **Opus 4.6** → complex builds from scratch, multi-system integrations, architecture decisions
+- **Sonnet 4.6** → simpler tasks, straightforward requests, quick lookups, day-to-day chat
+
 ## Notes
 - Storage constraint: 64GB SSD — clone repos on-demand, clean up when done
 - Git global config: user.name = "Clovis", user.email = asaussier99@gmail.com

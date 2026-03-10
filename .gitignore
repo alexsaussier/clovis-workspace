@@ -1,0 +1,17 @@
+# Never push credentials
+credentials/
+*.key
+*.pem
+secrets/
+
+# Inbound media (voice messages etc)
+media/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
